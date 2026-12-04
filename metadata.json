@@ -1,0 +1,6 @@
+{
+  "name": "Apriori Studio — Análisis de Reglas de Asociación",
+  "description": "Plataforma analítica interactiva de sistemas de recomendación mediante el Algoritmo Apriori, visualización de grafos de asociación y toma de decisiones gerenciales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
